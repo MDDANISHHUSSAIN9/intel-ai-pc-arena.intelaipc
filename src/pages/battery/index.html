@@ -49,7 +49,9 @@
         crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="/src/styles/pages/battery.css">
+  <link rel="stylesheet" href="/src/styles/chrome.css">
 
 
 <script type="application/ld+json">
@@ -65,68 +67,7 @@
 
 
 
-<style>
-  .battery-section {
-    padding: var(--space-8) 0 var(--space-12);
-    max-width: 1080px;
-    margin: 0 auto;
-  }
 
-  .workload-selector {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-  }
-
-  .workload-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    min-height: 44px;
-    padding: 0.5rem 1.25rem;
-    border-radius: var(--radius-full);
-    border: 1px solid var(--luna-border);
-    background: transparent;
-    color: var(--luna-ink-muted);
-    font-size: var(--font-sm);
-    font-weight: var(--fw-regular);
-    transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
-  }
-
-  .workload-btn:hover {
-    background: var(--luna-surface-elevated);
-    color: var(--luna-ink);
-  }
-
-  .workload-btn.active {
-    background: var(--luna-surface-elevated);
-    border-color: var(--luna-purple);
-    color: var(--luna-ink);
-    font-weight: var(--fw-medium);
-  }
-
-  .battery-arena-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: var(--space-4);
-    padding: var(--space-8);
-  }
-
-  .disclosure-card {
-    border: 1px solid var(--luna-border);
-    border-left: 1px solid var(--luna-cyan);
-  }
-
-  .warning-banner {
-    background: var(--luna-surface-elevated);
-    border: 1px solid var(--luna-warning);
-    border-radius: var(--radius-md);
-    padding: var(--space-4);
-    color: var(--luna-warning);
-  }
-</style>
 
 </head>
 <body>
@@ -181,94 +122,7 @@
   </div>
 </header>
 
-<style>
-  .site-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: var(--header-height);
-    z-index: var(--z-sticky);
-    background: var(--luna-canvas);
-    border-bottom: 1px solid var(--luna-border);
-  }
 
-  .header-inner {
-    height: 100%;
-  }
-
-  .brand-icon {
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--luna-purple);
-    border-radius: var(--radius-md);
-    font-size: var(--font-md);
-    color: var(--luna-ink);
-  }
-
-  .brand-name {
-    font-family: var(--font-display);
-    font-size: var(--font-lg);
-    font-weight: var(--fw-bold);
-    letter-spacing: -0.01em;
-    display: block;
-    line-height: 1.2;
-  }
-
-  .text-purple { color: var(--luna-purple); }
-  .text-cyan { color: var(--luna-cyan); }
-
-  .brand-tagline {
-    font-size: var(--font-xs);
-    color: var(--luna-ink-muted);
-    letter-spacing: 0.02em;
-  }
-
-  .header-brand { text-decoration: none; color: var(--luna-ink); }
-  .header-brand:hover { color: var(--luna-ink); }
-
-  .header-nav-link {
-    font-size: var(--font-sm);
-    font-weight: var(--fw-regular);
-    color: var(--luna-ink-muted);
-    padding: 0.5rem 0.75rem;
-    border-radius: var(--radius-full);
-    transition: background-color var(--transition-fast), color var(--transition-fast);
-  }
-
-  .header-nav-link:hover {
-    color: var(--luna-ink);
-    background: var(--luna-surface-elevated);
-  }
-
-  .header-progress {
-    flex: 1;
-    max-width: 360px;
-    margin: 0 var(--space-6);
-  }
-
-  .session-score {
-    display: flex;
-    align-items: center;
-    gap: var(--space-2);
-    font-size: var(--font-sm);
-    font-weight: var(--fw-medium);
-    font-variant-numeric: tabular-nums;
-    padding: 0.375rem 0.875rem;
-    background: var(--luna-surface);
-    border: 1px solid var(--luna-border);
-    border-radius: var(--radius-full);
-  }
-
-  @media (max-width: 768px) {
-    .header-progress { max-width: 180px; margin: 0 var(--space-3); }
-    .brand-icon { width: 34px; height: 34px; font-size: var(--font-base); }
-    .brand-name { font-size: var(--font-base); }
-  }
-</style>
 
   <!-- Main Content -->
   <main class="page-content" id="main-content">
@@ -379,42 +233,7 @@
   </div>
 </footer>
 
-<style>
-  .site-footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: var(--footer-height);
-    z-index: var(--z-sticky);
-    background: var(--luna-canvas);
-    border-top: 1px solid var(--luna-border);
-  }
 
-  .footer-inner {
-    height: 100%;
-  }
-
-  .footer-credit {
-    font-size: var(--font-xs);
-    color: var(--luna-ink-muted);
-    line-height: 1.5;
-  }
-
-  .footer-credit strong {
-    color: var(--luna-ink);
-    font-weight: var(--fw-medium);
-  }
-
-  .footer-links a {
-    font-size: var(--font-sm);
-    color: var(--luna-ink-muted);
-  }
-
-  .footer-links a:hover {
-    color: var(--luna-ink);
-  }
-</style>
 
   <!-- Bootstrap 5.3 JS Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
@@ -425,13 +244,13 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
 
   <!-- Core App JS -->
-  <script src="/static/js/catalog.js"></script>
-  <script src="/static/js/qr-local.js"></script>
-  <script src="/static/js/local-api.js"></script>
-  <script src="/static/js/app.js"></script>
+  <script type="module" src="/src/scripts/catalog.js"></script>
+  <script type="module" src="/src/scripts/qr-local.js"></script>
+  <script type="module" src="/src/scripts/local-api.js"></script>
+  <script type="module" src="/src/scripts/app.js"></script>
 
 
-<script src="/static/js/battery.js"></script>
+<script type="module" src="/src/scripts/battery.js"></script>
 
 </body>
 </html>

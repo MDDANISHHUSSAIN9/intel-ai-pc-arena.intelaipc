@@ -756,10 +756,11 @@ h6 { font-size: var(--font-base); }
   align-items: center;
   justify-content: center;
   opacity: 0;
+  pointer-events: none;
   transition: opacity 0.2s ease;
 }
 
-.loading-overlay--visible { opacity: 1; }
+.loading-overlay--visible { opacity: 1; pointer-events: auto; }
 .loading-overlay__content { text-align: center; }
 .loading-overlay__text { margin-top: var(--space-4); color: var(--luna-ink-muted); font-size: var(--font-sm); }
 .loading-spinner {

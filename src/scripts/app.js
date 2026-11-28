@@ -227,10 +227,13 @@
                     <p class="loading-overlay__text">${message}</p>
                 </div>
             `;
-            document.body.appendChild(this.overlay);
+            const overlay = this.overlay;
+            document.body.appendChild(overlay);
 
             requestAnimationFrame(() => {
-                this.overlay.classList.add('loading-overlay--visible');
+                if (this.overlay === overlay) {
+                    overlay.classList.add('loading-overlay--visible');
+                }
             });
         },
 

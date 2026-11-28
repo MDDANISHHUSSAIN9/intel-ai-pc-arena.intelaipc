@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2D Laptop Battle Arena &amp; Spec Sheet — Intel AI PC Arena</title>
-  <meta name="description" content="Watch your two chosen laptops clash in a fullscreen 2D Street Fighter battle driven by real Cinebench, 3DMark, NPU TOPS, and battery stats—with an optional spec sheet.">
-  <meta name="keywords" content="2D laptop battle arena, spec comparison sheet, Intel Core Ultra vs Ryzen AI battle, NPU comparison">
+  <title>Choose AI Laptop Fighters (Player 1 &amp; Player 2) — Intel AI PC Arena</title>
+  <meta name="description" content="Browse verified Intel Core Ultra and challenger laptops, filter by NPU AI readiness, brand, and INR budget, and pick Player 1 &amp; Player 2 for the 2D Battle Arena.">
+  <meta name="keywords" content="AI PC laptops India, Intel Core Ultra laptops, NPU laptop filter, compare ASUS Lenovo HP Dell Acer laptops">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="author" content="Intel AI PC Arena">
   <meta name="theme-color" content="#0F0F1A">
 
   <!-- Canonical & PWA -->
-  <link rel="canonical" href="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/compare">
+  <link rel="canonical" href="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops">
   <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
   <link rel="apple-touch-icon" href="/static/images/og-preview.png">
   <link rel="manifest" href="/manifest.webmanifest">
@@ -20,9 +20,9 @@
   <meta property="og:site_name" content="Intel AI PC Arena">
   <meta property="og:locale" content="en_IN">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="2D Laptop Battle Arena &amp; Spec Sheet — Intel AI PC Arena">
-  <meta property="og:description" content="Watch your two chosen laptops clash in a fullscreen 2D Street Fighter battle driven by real Cinebench, 3DMark, NPU TOPS, and battery stats—with an optional spec sheet.">
-  <meta property="og:url" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/compare">
+  <meta property="og:title" content="Choose AI Laptop Fighters (Player 1 &amp; Player 2) — Intel AI PC Arena">
+  <meta property="og:description" content="Browse verified Intel Core Ultra and challenger laptops, filter by NPU AI readiness, brand, and INR budget, and pick Player 1 &amp; Player 2 for the 2D Battle Arena.">
+  <meta property="og:url" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops">
   <meta property="og:image" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/static/images/og-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -30,8 +30,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="2D Laptop Battle Arena &amp; Spec Sheet — Intel AI PC Arena">
-  <meta name="twitter:description" content="Watch your two chosen laptops clash in a fullscreen 2D Street Fighter battle driven by real Cinebench, 3DMark, NPU TOPS, and battery stats—with an optional spec sheet.">
+  <meta name="twitter:title" content="Choose AI Laptop Fighters (Player 1 &amp; Player 2) — Intel AI PC Arena">
+  <meta name="twitter:description" content="Browse verified Intel Core Ultra and challenger laptops, filter by NPU AI readiness, brand, and INR budget, and pick Player 1 &amp; Player 2 for the 2D Battle Arena.">
   <meta name="twitter:image" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/static/images/og-preview.png">
 
   <!-- Google Fonts: Space Grotesk (display) + Inter (body UI) -->
@@ -49,20 +49,113 @@
         crossorigin="anonymous" referrerpolicy="no-referrer">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="/static/css/main.css">
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="/src/styles/pages/laptops.css">
+  <link rel="stylesheet" href="/src/styles/chrome.css">
 
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/"},
-    {"@type": "ListItem", "position": 2, "name": "Contenders", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops"},
-    {"@type": "ListItem", "position": 3, "name": "2D Battle Arena", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/compare"}
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "AI PC Laptop Contender Catalog",
+      "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops",
+      "description": "Filterable roster of Intel Core Ultra AI PCs and challenger laptops ready for head-to-head 2D spec-driven combat."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/"},
+        {"@type": "ListItem", "position": 2, "name": "Laptop Contenders", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops"}
+      ]
+    }
+
+    ,{
+      "@type": "ItemList",
+      "name": "Available AI PC Contenders",
+      "numberOfItems": 10,
+      "itemListElement": [
+
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Acer Swift Go 14 AI (SFG14-73)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#904da527-57a5-4f12-aab3-87b5c317a749"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ASUS Zenbook 14 OLED (UX3405MA)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#ef445015-9576-4175-b66d-03421e95ca3b"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ASUS ROG Zephyrus G16 (GU605MV)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#b4d087f6-0076-4b43-a9f5-04c25181d466"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "ASUS Vivobook S 15 OLED (M5506UA)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#239f84f7-2ae5-4ec8-aecc-4aef346b3d4e"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Dell Inspiron 15 (3530)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#440f8a1b-732a-4216-b900-d84b77edd8d4"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Dell XPS 13 (9340)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#2e12dee4-1f31-4952-b275-218074d96020"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "HP Pavilion 15 (eg3027TU)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#2803bf1f-31a6-41a8-b32e-cfa80dac6dec"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "HP Spectre x360 14 (eu0556TU)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#03264d2f-cbf4-4fe7-bf24-39964947d2ef"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Lenovo Yoga Slim 7i Aura Edition",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#a7955c96-9c5a-45d7-80d4-422dd3c02e74"
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Lenovo IdeaPad Slim 5 (16ABR8)",
+          "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/laptops#b8929ccb-a224-4072-a6d9-4c437e5117a5"
+        }
+
+      ]
+    }
+
   ]
 }
 </script>
+
+
 
 
 
@@ -119,101 +212,116 @@
   </div>
 </header>
 
-<style>
-  .site-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: var(--header-height);
-    z-index: var(--z-sticky);
-    background: var(--luna-canvas);
-    border-bottom: 1px solid var(--luna-border);
-  }
 
-  .header-inner {
-    height: 100%;
-  }
-
-  .brand-icon {
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--luna-purple);
-    border-radius: var(--radius-md);
-    font-size: var(--font-md);
-    color: var(--luna-ink);
-  }
-
-  .brand-name {
-    font-family: var(--font-display);
-    font-size: var(--font-lg);
-    font-weight: var(--fw-bold);
-    letter-spacing: -0.01em;
-    display: block;
-    line-height: 1.2;
-  }
-
-  .text-purple { color: var(--luna-purple); }
-  .text-cyan { color: var(--luna-cyan); }
-
-  .brand-tagline {
-    font-size: var(--font-xs);
-    color: var(--luna-ink-muted);
-    letter-spacing: 0.02em;
-  }
-
-  .header-brand { text-decoration: none; color: var(--luna-ink); }
-  .header-brand:hover { color: var(--luna-ink); }
-
-  .header-nav-link {
-    font-size: var(--font-sm);
-    font-weight: var(--fw-regular);
-    color: var(--luna-ink-muted);
-    padding: 0.5rem 0.75rem;
-    border-radius: var(--radius-full);
-    transition: background-color var(--transition-fast), color var(--transition-fast);
-  }
-
-  .header-nav-link:hover {
-    color: var(--luna-ink);
-    background: var(--luna-surface-elevated);
-  }
-
-  .header-progress {
-    flex: 1;
-    max-width: 360px;
-    margin: 0 var(--space-6);
-  }
-
-  .session-score {
-    display: flex;
-    align-items: center;
-    gap: var(--space-2);
-    font-size: var(--font-sm);
-    font-weight: var(--fw-medium);
-    font-variant-numeric: tabular-nums;
-    padding: 0.375rem 0.875rem;
-    background: var(--luna-surface);
-    border: 1px solid var(--luna-border);
-    border-radius: var(--radius-full);
-  }
-
-  @media (max-width: 768px) {
-    .header-progress { max-width: 180px; margin: 0 var(--space-3); }
-    .brand-icon { width: 34px; height: 34px; font-size: var(--font-base); }
-    .brand-name { font-size: var(--font-base); }
-  }
-</style>
 
   <!-- Main Content -->
   <main class="page-content" id="main-content">
 
-<section class="arena-fullscreen-overlay arena-fullscreen-overlay--page" id="comparison-page"
-         data-page="comparison" data-step="3" data-total-steps="5"
-         aria-label="2D Laptop Battle Arena">
+<section class="laptop-select-section container" id="laptop-select-page" data-page="laptop-select" data-step="2" data-total-steps="5">
+  <div class="flex items-center justify-between flex-wrap gap-4 mb-6">
+    <div>
+      <span class="badge badge-primary mb-2">Step 2 of 5 • Pick Your Fighters</span>
+      <h1 class="mb-1">Choose fighters for Player 1 &amp; Player 2</h1>
+      <p class="text-secondary mb-0">Select a slot below or click any laptop—new picks automatically swap into the active slot without unselecting first.</p>
+    </div>
+    <div class="glass-card-static py-4 px-6">
+      <span class="text-xs text-muted text-uppercase">Selected</span>
+      <div class="text-2xl fw-bold text-cyan" id="selected-count-display" data-selected-count="0" style="font-variant-numeric: tabular-nums;">0 / 2</div>
+    </div>
+  </div>
+
+  <!-- Player 1 & Player 2 Contender Slots -->
+  <div class="fighter-slots-bar mb-6" id="fighter-slots-bar" role="group" aria-label="Player 1 and Player 2 contender slots">
+    <button type="button" class="fighter-slot-card fighter-slot-card--p1 fighter-slot-card--active" id="slot-card-p1" data-slot="0" aria-pressed="true">
+      <div class="flex items-center justify-between gap-2 w-full mb-2">
+        <span class="badge badge-accent">Player 1</span>
+        <span class="fighter-slot-status" id="slot-p1-status">Selecting next…</span>
+      </div>
+      <div class="fighter-slot-name" id="slot-p1-name">Choose a laptop below</div>
+      <div class="fighter-slot-meta" id="slot-p1-meta">Click any contender to assign Player 1</div>
+    </button>
+
+    <div class="fighter-slots-vs" aria-hidden="true">VS</div>
+
+    <button type="button" class="fighter-slot-card fighter-slot-card--p2" id="slot-card-p2" data-slot="1" aria-pressed="false">
+      <div class="flex items-center justify-between gap-2 w-full mb-2">
+        <span class="badge badge-npu">Player 2</span>
+        <span class="fighter-slot-status" id="slot-p2-status">Waiting</span>
+      </div>
+      <div class="fighter-slot-name" id="slot-p2-name">Choose a laptop below</div>
+      <div class="fighter-slot-meta" id="slot-p2-meta">Click any contender to assign Player 2</div>
+    </button>
+  </div>
+
+  <!-- Filter Bar -->
+  <div class="glass-card-static filter-bar" id="laptop-filter-bar">
+    <div>
+      <label for="filter-brand" class="form-label">Brand</label>
+      <select id="filter-brand" class="form-select" data-filter="brand">
+        <option value="">All Brands</option>
+        <option value="ASUS">ASUS</option>
+        <option value="HP">HP</option>
+        <option value="Lenovo">Lenovo</option>
+        <option value="Dell">Dell</option>
+        <option value="Acer">Acer</option>
+      </select>
+    </div>
+
+    <div class="flex items-center gap-3 pb-2">
+      <label class="toggle-switch" for="filter-npu">
+        <input type="checkbox" id="filter-npu" data-filter="has_npu">
+        <span class="toggle-slider"></span>
+      </label>
+      <label for="filter-npu" class="text-sm fw-medium mb-0" style="cursor: pointer;">AI PC (NPU) Only</label>
+    </div>
+
+    <div>
+      <div class="flex justify-between mb-1">
+        <label for="filter-max-price" class="form-label mb-0">Max Price</label>
+        <span class="text-xs fw-semibold text-cyan" id="filter-price-label" style="font-variant-numeric: tabular-nums;">₹2,50,000</span>
+      </div>
+      <input type="range" id="filter-max-price" class="range-slider" min="40000" max="250000" step="5000" value="250000" data-filter="max_price">
+    </div>
+
+    <div>
+      <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm" data-action="reset-filters">
+        <i class="fas fa-rotate-left" aria-hidden="true"></i>
+        <span>Reset</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Laptops List (Luna Game List Item rows populated by comparison.js) -->
+  <div id="laptops-grid" class="laptop-grid" data-api="/api/laptops" aria-live="polite">
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+    <div class="skeleton"></div>
+  </div>
+
+  <!-- Empty state -->
+  <div id="laptops-empty-state" class="glass-card-static text-center py-12 hidden">
+    <i class="fas fa-laptop text-3xl text-muted mb-3" aria-hidden="true"></i>
+    <h2 class="text-xl fw-bold">No laptops match those filters</h2>
+    <p class="text-secondary text-sm mb-4">Try widening your price range or toggling off the NPU filter.</p>
+    <button type="button" id="empty-reset-btn" class="btn btn-outline">Show All Laptops</button>
+  </div>
+</section>
+
+<!-- Sticky Bottom Arena Bar -->
+<div class="sticky-compare-bar" id="sticky-compare-bar">
+  <div class="container flex items-center justify-between flex-wrap gap-4">
+    <div class="flex items-center gap-3 flex-wrap" id="selected-laptops-preview">
+      <span class="text-sm text-secondary">Pick 2 fighters above to launch the fullscreen 2D Battle Arena.</span>
+    </div>
+    <button type="button" id="compare-selected-btn" class="btn btn-primary btn-lg" disabled data-action="enter-arena">
+      <i class="fas fa-fist-raised" aria-hidden="true"></i>
+      <span>Enter Battle Arena</span>
+    </button>
+  </div>
+</div>
+
+<!-- Fullscreen 2D Battle Arena Overlay (launched automatically on Enter Battle Arena) -->
+<div id="arena-fullscreen-overlay" class="arena-fullscreen-overlay hidden" role="dialog" aria-modal="true" aria-label="2D Laptop Battle Arena">
   <!-- Shared 2D Street Fighter Battle Arena Partial -->
 <div class="arena-fullscreen-inner container" id="arena-fullscreen-inner">
   <!-- Arena Header -->
@@ -456,7 +564,7 @@
     </a>
   </div>
 </div>
-</section>
+</div>
 
   </main>
 
@@ -480,42 +588,7 @@
   </div>
 </footer>
 
-<style>
-  .site-footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: var(--footer-height);
-    z-index: var(--z-sticky);
-    background: var(--luna-canvas);
-    border-top: 1px solid var(--luna-border);
-  }
 
-  .footer-inner {
-    height: 100%;
-  }
-
-  .footer-credit {
-    font-size: var(--font-xs);
-    color: var(--luna-ink-muted);
-    line-height: 1.5;
-  }
-
-  .footer-credit strong {
-    color: var(--luna-ink);
-    font-weight: var(--fw-medium);
-  }
-
-  .footer-links a {
-    font-size: var(--font-sm);
-    color: var(--luna-ink-muted);
-  }
-
-  .footer-links a:hover {
-    color: var(--luna-ink);
-  }
-</style>
 
   <!-- Bootstrap 5.3 JS Bundle -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
@@ -526,14 +599,14 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
 
   <!-- Core App JS -->
-  <script src="/static/js/catalog.js"></script>
-  <script src="/static/js/qr-local.js"></script>
-  <script src="/static/js/local-api.js"></script>
-  <script src="/static/js/app.js"></script>
+  <script type="module" src="/src/scripts/catalog.js"></script>
+  <script type="module" src="/src/scripts/qr-local.js"></script>
+  <script type="module" src="/src/scripts/local-api.js"></script>
+  <script type="module" src="/src/scripts/app.js"></script>
 
 
-<script src="/static/js/arena_battle.js"></script>
-<script src="/static/js/comparison.js"></script>
+<script type="module" src="/src/scripts/arena_battle.js"></script>
+<script type="module" src="/src/scripts/comparison.js"></script>
 
 </body>
 </html>

@@ -1,7 +1,7 @@
 flowchart TD
-    Browser["Browser"] --> Pages["Page HTML in dist/"]
-    Pages --> Styles["main.css"]
-    Pages --> Controls["Page scripts in static/js/"]
+    Browser["Browser"] --> Pages["index.html and src/pages/"]
+    Pages --> Styles["CSS in src/styles/"]
+    Pages --> Controls["Page scripts in src/scripts/"]
     Controls -->|Use shared helpers| App["app.js"]
     Controls -->|Roster and arena| Compare["comparison.js"]
     Compare -->|Animates the fight| Engine["arena_battle.js"]

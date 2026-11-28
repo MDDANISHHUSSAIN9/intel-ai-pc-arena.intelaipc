@@ -31,15 +31,15 @@
 
   <rect class="node entry" x="300" y="24" width="240" height="56" rx="10"/>
   <text class="name" x="420" y="47">HTML pages</text>
-  <text class="detail" x="420" y="66">Browser opens a page under dist/</text>
+  <text class="detail" x="420" y="66">index.html and src/pages/</text>
 
   <rect class="node entry" x="42" y="115" width="214" height="56" rx="10"/>
-  <text class="name" x="149" y="138">main.css</text>
-  <text class="detail" x="149" y="157">Shared styling and layout</text>
+  <text class="name" x="149" y="138">src/styles/</text>
+  <text class="detail" x="149" y="157">Shared and page-specific CSS</text>
 
   <rect class="node script" x="300" y="115" width="240" height="56" rx="10"/>
   <text class="name" x="420" y="138">Page scripts</text>
-  <text class="detail" x="420" y="157">Controls in static/js/</text>
+  <text class="detail" x="420" y="157">Controls in src/scripts/</text>
 
   <rect class="node script" x="300" y="206" width="240" height="56" rx="10"/>
   <text class="name" x="420" y="229">app.js</text>
