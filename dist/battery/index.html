@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laptop Battery Endurance Showdown — Intel AI PC Arena</title>
+  <meta name="description" content="Compare real-world laptop battery endurance across Video Playback, Web Browsing, Office Multitasking, and NPU AI workloads with full test condition disclosures.">
+  <meta name="keywords" content="laptop battery comparison, AI PC battery endurance, NPU vs CPU battery drain, Intel Lunar Lake battery life">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Intel AI PC Arena">
+  <meta name="theme-color" content="#0F0F1A">
+
+  <!-- Canonical & PWA -->
+  <link rel="canonical" href="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/battery">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
+  <link rel="apple-touch-icon" href="/static/images/og-preview.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:site_name" content="Intel AI PC Arena">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Laptop Battery Endurance Showdown — Intel AI PC Arena">
+  <meta property="og:description" content="Compare real-world laptop battery endurance across Video Playback, Web Browsing, Office Multitasking, and NPU AI workloads with full test condition disclosures.">
+  <meta property="og:url" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/battery">
+  <meta property="og:image" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/static/images/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Intel AI PC Arena 2D Laptop Battle Preview">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Laptop Battery Endurance Showdown — Intel AI PC Arena">
+  <meta name="twitter:description" content="Compare real-world laptop battery endurance across Video Playback, Web Browsing, Office Multitasking, and NPU AI workloads with full test condition disclosures.">
+  <meta name="twitter:image" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/static/images/og-preview.png">
+
+  <!-- Google Fonts: Space Grotesk (display) + Inter (body UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YcnS/NPq0yddRly4Fid8gDtVrKGH8sM1Vhk+" crossorigin="anonymous">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/static/css/main.css">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/"},
+    {"@type": "ListItem", "position": 2, "name": "Battery Showdown", "item": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/battery"}
+  ]
+}
+</script>
+
+
+
+<style>
+  .battery-section {
+    padding: var(--space-8) 0 var(--space-12);
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .workload-selector {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .workload-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 44px;
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--luna-border);
+    background: transparent;
+    color: var(--luna-ink-muted);
+    font-size: var(--font-sm);
+    font-weight: var(--fw-regular);
+    transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+  }
+
+  .workload-btn:hover {
+    background: var(--luna-surface-elevated);
+    color: var(--luna-ink);
+  }
+
+  .workload-btn.active {
+    background: var(--luna-surface-elevated);
+    border-color: var(--luna-purple);
+    color: var(--luna-ink);
+    font-weight: var(--fw-medium);
+  }
+
+  .battery-arena-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-4);
+    padding: var(--space-8);
+  }
+
+  .disclosure-card {
+    border: 1px solid var(--luna-border);
+    border-left: 1px solid var(--luna-cyan);
+  }
+
+  .warning-banner {
+    background: var(--luna-surface-elevated);
+    border: 1px solid var(--luna-warning);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    color: var(--luna-warning);
+  }
+</style>
+
+</head>
+<body>
+  <!-- Subtle Canvas Backdrop -->
+  <div class="animated-bg" aria-hidden="true"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Header -->
+  <!-- Site Header -->
+<header class="site-header" id="site-header">
+  <div class="header-inner container flex items-center justify-between">
+    <!-- Brand -->
+    <a href="/" class="header-brand flex items-center gap-3" aria-label="Intel AI PC Arena Home">
+      <div class="brand-icon" aria-hidden="true">
+        <i class="fas fa-microchip"></i>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">AI PC <span class="text-purple">Arena</span></span>
+        <span class="brand-tagline hide-mobile">Play. Battle. Discover.</span>
+      </div>
+    </a>
+
+    <!-- Progress Indicator (hidden on landing) -->
+    <div class="header-progress" id="header-progress" data-step="0" style="display: none;">
+      <div class="step-progress">
+        <div class="step-dot" data-step="1">1</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="2">2</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="3">3</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="4">4</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="5">5</div>
+      </div>
+    </div>
+
+    <!-- Navigation & Session Info -->
+    <nav class="header-actions flex items-center gap-3" aria-label="Primary navigation">
+      <a href="/profile" class="header-nav-link hide-mobile">Profile</a>
+      <a href="/laptops" class="header-nav-link hide-mobile">Laptops</a>
+      <a href="/compare" class="header-nav-link hide-mobile">Arena</a>
+      <a href="/ai-education" class="header-nav-link hide-mobile">Architecture</a>
+      <a href="/battery" class="header-nav-link hide-mobile">Battery Lab</a>
+      <div class="session-score" id="header-score" style="display: none;" aria-label="Current score">
+        <i class="fas fa-bolt text-cyan" aria-hidden="true"></i>
+        <span id="header-score-value">0</span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-height);
+    z-index: var(--z-sticky);
+    background: var(--luna-canvas);
+    border-bottom: 1px solid var(--luna-border);
+  }
+
+  .header-inner {
+    height: 100%;
+  }
+
+  .brand-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--luna-purple);
+    border-radius: var(--radius-md);
+    font-size: var(--font-md);
+    color: var(--luna-ink);
+  }
+
+  .brand-name {
+    font-family: var(--font-display);
+    font-size: var(--font-lg);
+    font-weight: var(--fw-bold);
+    letter-spacing: -0.01em;
+    display: block;
+    line-height: 1.2;
+  }
+
+  .text-purple { color: var(--luna-purple); }
+  .text-cyan { color: var(--luna-cyan); }
+
+  .brand-tagline {
+    font-size: var(--font-xs);
+    color: var(--luna-ink-muted);
+    letter-spacing: 0.02em;
+  }
+
+  .header-brand { text-decoration: none; color: var(--luna-ink); }
+  .header-brand:hover { color: var(--luna-ink); }
+
+  .header-nav-link {
+    font-size: var(--font-sm);
+    font-weight: var(--fw-regular);
+    color: var(--luna-ink-muted);
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-full);
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+  }
+
+  .header-nav-link:hover {
+    color: var(--luna-ink);
+    background: var(--luna-surface-elevated);
+  }
+
+  .header-progress {
+    flex: 1;
+    max-width: 360px;
+    margin: 0 var(--space-6);
+  }
+
+  .session-score {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-sm);
+    font-weight: var(--fw-medium);
+    font-variant-numeric: tabular-nums;
+    padding: 0.375rem 0.875rem;
+    background: var(--luna-surface);
+    border: 1px solid var(--luna-border);
+    border-radius: var(--radius-full);
+  }
+
+  @media (max-width: 768px) {
+    .header-progress { max-width: 180px; margin: 0 var(--space-3); }
+    .brand-icon { width: 34px; height: 34px; font-size: var(--font-base); }
+    .brand-name { font-size: var(--font-base); }
+  }
+</style>
+
+  <!-- Main Content -->
+  <main class="page-content" id="main-content">
+
+<section class="battery-section container" id="battery-page" data-page="battery" data-step="4" data-total-steps="5">
+  <div class="mb-8">
+    <span class="badge badge-secondary mb-2">Step 4 of 5 • Real-World Endurance</span>
+    <h1 class="text-3xl fw-extrabold mb-1">Battery <span class="text-gradient">Showdown</span></h1>
+    <p class="text-secondary mb-0">Switch workloads to see how each laptop holds up—with transparent test conditions.</p>
+  </div>
+
+  <!-- Workload Selector -->
+  <div class="glass-card-static mb-8">
+    <div class="form-label mb-3">Select Workload</div>
+    <div class="workload-selector" id="workload-selector" role="radiogroup" aria-label="Battery workload selector">
+      <button type="button" class="workload-btn active" id="workload-video" data-workload="video_playback" role="radio" aria-checked="true">
+        <i class="fas fa-film me-2" aria-hidden="true"></i>Video Playback
+      </button>
+      <button type="button" class="workload-btn" id="workload-web" data-workload="web_browsing" role="radio" aria-checked="false">
+        <i class="fas fa-globe me-2" aria-hidden="true"></i>Web Browsing
+      </button>
+      <button type="button" class="workload-btn" id="workload-ai" data-workload="ai_tasks" role="radio" aria-checked="false">
+        <i class="fas fa-brain me-2" aria-hidden="true"></i>AI Tasks (NPU vs CPU)
+      </button>
+      <button type="button" class="workload-btn" id="workload-productivity" data-workload="productivity" role="radio" aria-checked="false">
+        <i class="fas fa-briefcase me-2" aria-hidden="true"></i>Office &amp; Multitasking
+      </button>
+    </div>
+  </div>
+
+  <!-- Comparability Warning (shown by JS when test conditions differ) -->
+  <div id="battery-comparability-warning" class="warning-banner hidden mb-6" role="alert">
+    <div class="flex items-center gap-3">
+      <i class="fas fa-exclamation-triangle text-xl" aria-hidden="true"></i>
+      <div>
+        <div class="fw-bold">Test Conditions Differ</div>
+        <div class="text-sm" id="battery-warning-text">These two laptops were tested under different screen brightness or workload settings. Compare with caution.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Two Battery Visualizations -->
+  <div class="grid grid-2 gap-8 mb-8">
+    <article class="glass-card battery-arena-card" id="battery-card-a">
+      <span class="badge badge-primary" id="battery-a-brand">Laptop A</span>
+      <h2 class="text-xl fw-bold mb-0" id="battery-a-name">Contender A</h2>
+      <div class="battery-visual" aria-label="Laptop A remaining battery">
+        <div class="battery-fill" id="battery-a-fill" style="height: 75%;"></div>
+        <div class="battery-label" id="battery-a-pct">75%</div>
+      </div>
+      <div class="text-sm text-secondary" id="battery-a-duration">Estimated Runtime: — hrs</div>
+    </article>
+
+    <article class="glass-card battery-arena-card" id="battery-card-b">
+      <span class="badge badge-secondary" id="battery-b-brand">Laptop B</span>
+      <h2 class="text-xl fw-bold mb-0" id="battery-b-name">Contender B</h2>
+      <div class="battery-visual" aria-label="Laptop B remaining battery">
+        <div class="battery-fill medium" id="battery-b-fill" style="height: 55%;"></div>
+        <div class="battery-label" id="battery-b-pct">55%</div>
+      </div>
+      <div class="text-sm text-secondary" id="battery-b-duration">Estimated Runtime: — hrs</div>
+    </article>
+  </div>
+
+  <!-- Test Conditions Disclosure Card -->
+  <article class="glass-card-static disclosure-card mb-8" id="battery-disclosure-card">
+    <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+      <h3 class="text-lg fw-bold mb-0">
+        <i class="fas fa-clipboard-check text-secondary me-2" aria-hidden="true"></i>Test Conditions Disclosure
+      </h3>
+      <div class="flex gap-3 text-xs text-muted">
+        <span>Source: <strong id="battery-test-source" class="text-primary">Intel Lab / OEM Benchmark</strong></span>
+        <span>Test Date: <strong id="battery-test-date" class="text-primary">—</strong></span>
+      </div>
+    </div>
+    <p class="text-sm text-secondary mb-0" id="battery-test-conditions">
+      Standardized 150-nit display brightness, Wi-Fi connected, Windows Balanced power mode.
+    </p>
+  </article>
+
+  <div class="flex justify-end">
+    <button type="button" id="continue-to-recommendations-btn" class="btn btn-primary btn-lg" data-action="generate-recommendations">
+      <span>Reveal My AI PC Match</span>
+      <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+    </button>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <!-- Site Footer -->
+<footer class="site-footer" id="site-footer">
+  <div class="footer-inner container flex items-center justify-between gap-4">
+    <span class="footer-credit flex items-center gap-2">
+      <i class="fas fa-microchip text-purple" aria-hidden="true"></i>
+      <strong>Intel AI PC Arena</strong>
+    </span>
+    <nav class="footer-links flex items-center gap-4 hide-mobile" aria-label="Footer navigation">
+      <a href="/profile">Profile</a>
+      <a href="/laptops">Contenders</a>
+      <a href="/compare">2D Arena</a>
+      <a href="/ai-education">NPU Guide</a>
+      <a href="/battery">Battery Lab</a>
+      <a href="/recommendations">Matches</a>
+      <a href="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/admin/login" rel="nofollow">Admin</a>
+    </nav>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--footer-height);
+    z-index: var(--z-sticky);
+    background: var(--luna-canvas);
+    border-top: 1px solid var(--luna-border);
+  }
+
+  .footer-inner {
+    height: 100%;
+  }
+
+  .footer-credit {
+    font-size: var(--font-xs);
+    color: var(--luna-ink-muted);
+    line-height: 1.5;
+  }
+
+  .footer-credit strong {
+    color: var(--luna-ink);
+    font-weight: var(--fw-medium);
+  }
+
+  .footer-links a {
+    font-size: var(--font-sm);
+    color: var(--luna-ink-muted);
+  }
+
+  .footer-links a:hover {
+    color: var(--luna-ink);
+  }
+</style>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+
+  <!-- Core App JS -->
+  <script src="/static/js/catalog.js"></script>
+  <script src="/static/js/qr-local.js"></script>
+  <script src="/static/js/local-api.js"></script>
+  <script src="/static/js/app.js"></script>
+
+
+<script src="/static/js/battery.js"></script>
+
+</body>
+</html>

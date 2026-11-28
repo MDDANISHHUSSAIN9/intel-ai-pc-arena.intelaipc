@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intel AI PC Arena — Compare AI Laptops in a 2D Battle Arena</title>
+  <meta name="description" content="Pit Intel Core Ultra and challenger laptops head-to-head in a fullscreen 2D Street Fighter Battle Arena powered by real CPU, GPU, NPU TOPS, and battery benchmarks.">
+  <meta name="keywords" content="Intel AI PC Arena, AI PC laptop comparison, Intel Core Ultra Battle Arena, NPU TOPS benchmark, laptop comparison tool India">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Intel AI PC Arena">
+  <meta name="theme-color" content="#0F0F1A">
+
+  <!-- Canonical & PWA -->
+  <link rel="canonical" href="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/">
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
+  <link rel="apple-touch-icon" href="/static/images/og-preview.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:site_name" content="Intel AI PC Arena">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Intel AI PC Arena — Compare AI Laptops in a 2D Battle Arena">
+  <meta property="og:description" content="Pit Intel Core Ultra and challenger laptops head-to-head in a fullscreen 2D Street Fighter Battle Arena powered by real CPU, GPU, NPU TOPS, and battery benchmarks.">
+  <meta property="og:url" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/">
+  <meta property="og:image" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/static/images/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Intel AI PC Arena 2D Laptop Battle Preview">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Intel AI PC Arena — Compare AI Laptops in a 2D Battle Arena">
+  <meta name="twitter:description" content="Pit Intel Core Ultra and challenger laptops head-to-head in a fullscreen 2D Street Fighter Battle Arena powered by real CPU, GPU, NPU TOPS, and battery benchmarks.">
+  <meta name="twitter:image" content="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/static/images/og-preview.png">
+
+  <!-- Google Fonts: Space Grotesk (display) + Inter (body UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YcnS/NPq0yddRly4Fid8gDtVrKGH8sM1Vhk+" crossorigin="anonymous">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/static/css/main.css">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Intel AI PC Arena",
+      "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/",
+      "description": "Multi-page interactive AI PC laptop discovery and 2D spec-driven battle comparison platform."
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Intel AI PC Arena",
+      "url": "https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "featureList": [
+        "Player Card Persona & Priority Builder",
+        "Fullscreen 2D Spec-Driven Laptop Battle Arena",
+        "Optional Hardware & Benchmark Spec Comparison Sheet",
+        "CPU vs GPU vs NPU Architecture Deep-Dive",
+        "Comparable-Workload Battery Endurance Lab",
+        "Profile-Weighted AI PC Match & QR Code Summary"
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+<style>
+  .landing-wrap {
+    padding: var(--space-8) 0 var(--space-12);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .luna-hero-banner {
+    display: grid;
+    grid-template-columns: 1.05fr 1.25fr;
+    align-items: center;
+    gap: var(--space-8);
+    padding: var(--space-8);
+    background: linear-gradient(135deg, #8B5CF6 0%, #6D28D9 100%);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-lg);
+  }
+
+  .luna-hero-title {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-3);
+    color: var(--luna-ink);
+  }
+
+  .luna-hero-copy {
+    font-size: var(--font-base);
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-6);
+    max-width: 52ch;
+  }
+
+  .luna-hero-cta {
+    background: var(--luna-canvas);
+    color: var(--luna-ink);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-md);
+    min-height: 48px;
+    padding: 0.75rem 1.5rem;
+    font-weight: var(--fw-semibold);
+  }
+
+  .luna-hero-cta:hover {
+    background: var(--luna-surface-elevated);
+    color: var(--luna-ink);
+  }
+
+  .luna-hero-stage {
+    background: var(--luna-canvas);
+    border: 1px solid var(--luna-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+
+  .hero-match-preview {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .hero-fighter-tile {
+    background: var(--luna-surface);
+    border: 1px solid var(--luna-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-4);
+    text-align: left;
+  }
+
+  .hero-fighter-tile--intel {
+    border-color: var(--luna-cyan);
+  }
+
+  .hero-vs-pill {
+    padding: 0.375rem 0.75rem;
+    border-radius: var(--radius-full);
+    background: var(--luna-surface-elevated);
+    border: 1px solid var(--luna-purple);
+    font-family: var(--font-display);
+    font-size: var(--font-xs);
+    font-weight: var(--fw-bold);
+    color: var(--luna-ink);
+  }
+
+  .hero-mini-bar {
+    height: 8px;
+    border-radius: var(--radius-full);
+    background: var(--luna-canvas);
+    border: 1px solid var(--luna-border);
+    overflow: hidden;
+    margin-top: var(--space-2);
+  }
+
+  .hero-mini-bar > span {
+    display: block;
+    height: 100%;
+    background: var(--luna-cyan);
+  }
+
+  .feature-card {
+    text-align: left;
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .feature-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.125rem;
+    background: var(--luna-surface-elevated);
+    border: 1px solid var(--luna-border);
+    color: var(--luna-cyan);
+  }
+
+  @media (max-width: 900px) {
+    .luna-hero-banner {
+      grid-template-columns: 1fr;
+      padding: var(--space-6);
+    }
+
+    .hero-match-preview {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-vs-pill {
+      justify-self: start;
+    }
+  }
+</style>
+
+</head>
+<body>
+  <!-- Subtle Canvas Backdrop -->
+  <div class="animated-bg" aria-hidden="true"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Header -->
+  <!-- Site Header -->
+<header class="site-header" id="site-header">
+  <div class="header-inner container flex items-center justify-between">
+    <!-- Brand -->
+    <a href="/" class="header-brand flex items-center gap-3" aria-label="Intel AI PC Arena Home">
+      <div class="brand-icon" aria-hidden="true">
+        <i class="fas fa-microchip"></i>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">AI PC <span class="text-purple">Arena</span></span>
+        <span class="brand-tagline hide-mobile">Play. Battle. Discover.</span>
+      </div>
+    </a>
+
+    <!-- Progress Indicator (hidden on landing) -->
+    <div class="header-progress" id="header-progress" data-step="0" style="display: none;">
+      <div class="step-progress">
+        <div class="step-dot" data-step="1">1</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="2">2</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="3">3</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="4">4</div>
+        <div class="step-line"></div>
+        <div class="step-dot" data-step="5">5</div>
+      </div>
+    </div>
+
+    <!-- Navigation & Session Info -->
+    <nav class="header-actions flex items-center gap-3" aria-label="Primary navigation">
+      <a href="/profile" class="header-nav-link hide-mobile">Profile</a>
+      <a href="/laptops" class="header-nav-link hide-mobile">Laptops</a>
+      <a href="/compare" class="header-nav-link hide-mobile">Arena</a>
+      <a href="/ai-education" class="header-nav-link hide-mobile">Architecture</a>
+      <a href="/battery" class="header-nav-link hide-mobile">Battery Lab</a>
+      <div class="session-score" id="header-score" style="display: none;" aria-label="Current score">
+        <i class="fas fa-bolt text-cyan" aria-hidden="true"></i>
+        <span id="header-score-value">0</span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-height);
+    z-index: var(--z-sticky);
+    background: var(--luna-canvas);
+    border-bottom: 1px solid var(--luna-border);
+  }
+
+  .header-inner {
+    height: 100%;
+  }
+
+  .brand-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--luna-purple);
+    border-radius: var(--radius-md);
+    font-size: var(--font-md);
+    color: var(--luna-ink);
+  }
+
+  .brand-name {
+    font-family: var(--font-display);
+    font-size: var(--font-lg);
+    font-weight: var(--fw-bold);
+    letter-spacing: -0.01em;
+    display: block;
+    line-height: 1.2;
+  }
+
+  .text-purple { color: var(--luna-purple); }
+  .text-cyan { color: var(--luna-cyan); }
+
+  .brand-tagline {
+    font-size: var(--font-xs);
+    color: var(--luna-ink-muted);
+    letter-spacing: 0.02em;
+  }
+
+  .header-brand { text-decoration: none; color: var(--luna-ink); }
+  .header-brand:hover { color: var(--luna-ink); }
+
+  .header-nav-link {
+    font-size: var(--font-sm);
+    font-weight: var(--fw-regular);
+    color: var(--luna-ink-muted);
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-full);
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+  }
+
+  .header-nav-link:hover {
+    color: var(--luna-ink);
+    background: var(--luna-surface-elevated);
+  }
+
+  .header-progress {
+    flex: 1;
+    max-width: 360px;
+    margin: 0 var(--space-6);
+  }
+
+  .session-score {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--font-sm);
+    font-weight: var(--fw-medium);
+    font-variant-numeric: tabular-nums;
+    padding: 0.375rem 0.875rem;
+    background: var(--luna-surface);
+    border: 1px solid var(--luna-border);
+    border-radius: var(--radius-full);
+  }
+
+  @media (max-width: 768px) {
+    .header-progress { max-width: 180px; margin: 0 var(--space-3); }
+    .brand-icon { width: 34px; height: 34px; font-size: var(--font-base); }
+    .brand-name { font-size: var(--font-base); }
+  }
+</style>
+
+  <!-- Main Content -->
+  <main class="page-content" id="main-content">
+
+<section class="landing-wrap container" id="landing-hero" data-page="landing">
+  <!-- Luna GameNight-Style Promotional Hero Banner (40/60 Split) -->
+  <div class="luna-hero-banner">
+    <div>
+      <div class="badge badge-secondary mb-3" style="background: rgba(15, 15, 26, 0.45); color: #FFFFFF; border-color: rgba(255, 255, 255, 0.25);">
+        <span>Intel AI PC Arena</span>
+      </div>
+      <h1 class="luna-hero-title">Play. Battle. Discover your ideal AI PC.</h1>
+      <p class="luna-hero-copy">
+        Pit laptops against each other in a fullscreen 2D Street Fighter-style showdown powered by real CPU, GPU, NPU, and battery specs—then unlock a tailored match with a scannable QR code.
+      </p>
+      <div class="flex items-center flex-wrap gap-3">
+        <button type="button" id="start-journey-btn" class="btn luna-hero-cta" data-action="start-journey" aria-label="Start your AI PC journey">
+          <i class="fas fa-bolt" aria-hidden="true"></i>
+          <span>Start Your Journey</span>
+        </button>
+        <span class="text-sm" style="color: rgba(255, 255, 255, 0.85);">No sign-up required</span>
+      </div>
+    </div>
+
+    <!-- Right Showcase Collage -->
+    <div class="luna-hero-stage" aria-hidden="true">
+      <div class="flex items-center justify-between">
+        <span class="text-xs fw-semibold text-muted">2D Arena Preview</span>
+        <span class="badge badge-npu">Intel AI Boost</span>
+      </div>
+
+      <div class="hero-match-preview">
+        <div class="hero-fighter-tile hero-fighter-tile--intel">
+          <div class="text-xs text-cyan fw-semibold mb-1">Neural Striker</div>
+          <div class="fw-bold text-sm">Intel Core Ultra AI PC</div>
+          <div class="text-xs text-muted">47 TOPS NPU · 32GB</div>
+          <div class="hero-mini-bar"><span style="width: 92%;"></span></div>
+        </div>
+
+        <span class="hero-vs-pill">VS</span>
+
+        <div class="hero-fighter-tile">
+          <div class="text-xs text-muted fw-semibold mb-1">Challenger</div>
+          <div class="fw-bold text-sm">Standard Laptop</div>
+          <div class="text-xs text-muted">CPU-Only · 16GB</div>
+          <div class="hero-mini-bar"><span style="width: 64%; background: var(--luna-purple);"></span></div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between text-xs text-muted pt-2" style="border-top: 1px solid var(--luna-border);">
+        <span>Spec-driven HP, ATK, DEF &amp; NPU Hyper</span>
+        <span class="text-cyan fw-semibold">Optional Spec Sheet</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 Core Pillars (Left-Aligned Luna Cards) -->
+  <div class="grid grid-3 gap-6 feature-cards-grid" role="list" aria-label="Arena highlights">
+    <article class="glass-card feature-card" role="listitem">
+      <div class="feature-icon-box" aria-hidden="true"><i class="fas fa-user-astronaut"></i></div>
+      <h2 class="text-xl fw-bold mb-0">Build Your Player Card</h2>
+      <p class="text-secondary text-sm mb-0">
+        Choose your persona—Student, Gamer, Creator, or Pro—set your INR budget, and rank what matters most.
+      </p>
+    </article>
+
+    <article class="glass-card feature-card" role="listitem">
+      <div class="feature-icon-box" aria-hidden="true"><i class="fas fa-gamepad"></i></div>
+      <h2 class="text-xl fw-bold mb-0">Fullscreen 2D Battle Arena</h2>
+      <p class="text-secondary text-sm mb-0">
+        Select two laptops to watch them clash in fullscreen 2D combat driven by their real hardware and benchmark scores.
+      </p>
+    </article>
+
+    <article class="glass-card feature-card" role="listitem">
+      <div class="feature-icon-box" aria-hidden="true"><i class="fas fa-qrcode"></i></div>
+      <h2 class="text-xl fw-bold mb-0">Battery &amp; QR Match</h2>
+      <p class="text-secondary text-sm mb-0">
+        Simulate comparable battery workloads and claim a personalized recommendation with a scannable takeaway QR code.
+      </p>
+    </article>
+  </div>
+
+  <!-- Explore Multi-Page Experience (Crawlable Hub Links) -->
+  <section class="glass-card-static" aria-label="Explore Intel AI PC Arena pages">
+    <div class="flex items-center justify-between flex-wrap gap-3 mb-4">
+      <div>
+        <h2 class="text-xl fw-bold mb-1">Explore Every Arena Stage</h2>
+        <p class="text-sm text-secondary mb-0">Jump directly into any interactive stage across our multi-page comparison platform.</p>
+      </div>
+      <span class="badge badge-secondary">5 Guided Pages</span>
+    </div>
+    <div class="grid grid-3 gap-4">
+      <a href="/profile" class="glass-card p-4 text-left" style="text-decoration: none;">
+        <div class="text-xs text-cyan fw-semibold mb-1">Step 1 • Personalize</div>
+        <div class="fw-bold text-base mb-1">Player Profile &amp; Budget</div>
+        <p class="text-xs text-secondary mb-0">Set Student, Gamer, Creator, or Pro weights and rank AI vs performance.</p>
+      </a>
+      <a href="/laptops" class="glass-card p-4 text-left" style="text-decoration: none;">
+        <div class="text-xs text-cyan fw-semibold mb-1">Step 2 • Roster</div>
+        <div class="fw-bold text-base mb-1">Contender Catalog &amp; Filters</div>
+        <p class="text-xs text-secondary mb-0">Filter AI PCs by brand, dedicated NPU TOPS, and max INR price.</p>
+      </a>
+      <a href="/compare" class="glass-card p-4 text-left" style="text-decoration: none;">
+        <div class="text-xs text-cyan fw-semibold mb-1">Step 3 • Combat</div>
+        <div class="fw-bold text-base mb-1">2D Street Fighter Arena</div>
+        <p class="text-xs text-secondary mb-0">Watch spec-computed fighters clash fullscreen with optional spec sheet.</p>
+      </a>
+      <a href="/ai-education" class="glass-card p-4 text-left" style="text-decoration: none;">
+        <div class="text-xs text-purple fw-semibold mb-1">Deep Dive • Silicon</div>
+        <div class="fw-bold text-base mb-1">CPU vs GPU vs NPU Guide</div>
+        <p class="text-xs text-secondary mb-0">Understand why dedicated NPUs and Intel AI Boost transform battery &amp; AI speed.</p>
+      </a>
+      <a href="/battery" class="glass-card p-4 text-left" style="text-decoration: none;">
+        <div class="text-xs text-cyan fw-semibold mb-1">Step 4 • Endurance</div>
+        <div class="fw-bold text-base mb-1">Battery Workload Lab</div>
+        <p class="text-xs text-secondary mb-0">Compare video playback, browsing, office, and NPU AI workloads fairly.</p>
+      </a>
+      <a href="/recommendations" class="glass-card p-4 text-left" style="text-decoration: none;">
+        <div class="text-xs text-cyan fw-semibold mb-1">Step 5 • Verdict</div>
+        <div class="fw-bold text-base mb-1">Suitability Match &amp; Radar</div>
+        <p class="text-xs text-secondary mb-0">See ranked suitability percentages, Chart.js radar scores, and QR takeaway.</p>
+      </a>
+    </div>
+  </section>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <!-- Site Footer -->
+<footer class="site-footer" id="site-footer">
+  <div class="footer-inner container flex items-center justify-between gap-4">
+    <span class="footer-credit flex items-center gap-2">
+      <i class="fas fa-microchip text-purple" aria-hidden="true"></i>
+      <strong>Intel AI PC Arena</strong>
+    </span>
+    <nav class="footer-links flex items-center gap-4 hide-mobile" aria-label="Footer navigation">
+      <a href="/profile">Profile</a>
+      <a href="/laptops">Contenders</a>
+      <a href="/compare">2D Arena</a>
+      <a href="/ai-education">NPU Guide</a>
+      <a href="/battery">Battery Lab</a>
+      <a href="/recommendations">Matches</a>
+      <a href="https://intel-ai-pc-arena.intelaipc-challenge.workers.dev/admin/login" rel="nofollow">Admin</a>
+    </nav>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--footer-height);
+    z-index: var(--z-sticky);
+    background: var(--luna-canvas);
+    border-top: 1px solid var(--luna-border);
+  }
+
+  .footer-inner {
+    height: 100%;
+  }
+
+  .footer-credit {
+    font-size: var(--font-xs);
+    color: var(--luna-ink-muted);
+    line-height: 1.5;
+  }
+
+  .footer-credit strong {
+    color: var(--luna-ink);
+    font-weight: var(--fw-medium);
+  }
+
+  .footer-links a {
+    font-size: var(--font-sm);
+    color: var(--luna-ink-muted);
+  }
+
+  .footer-links a:hover {
+    color: var(--luna-ink);
+  }
+</style>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+
+  <!-- Core App JS -->
+  <script src="/static/js/catalog.js"></script>
+  <script src="/static/js/qr-local.js"></script>
+  <script src="/static/js/local-api.js"></script>
+  <script src="/static/js/app.js"></script>
+
+
+<script src="/static/js/landing.js"></script>
+
+</body>
+</html>

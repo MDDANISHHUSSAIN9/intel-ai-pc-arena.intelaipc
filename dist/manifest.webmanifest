@@ -1,0 +1,25 @@
+{
+  "name": "Intel AI PC Arena",
+  "short_name": "AI PC Arena",
+  "description": "Play, battle, and discover your ideal AI PC with a spec-driven 2D Battle Arena, NPU architecture guide, battery lab, and personalized QR recommendation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0F0F1A",
+  "theme_color": "#8B5CF6",
+  "orientation": "any",
+  "categories": ["technology", "utilities", "education", "games"],
+  "icons": [
+    {
+      "src": "/static/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/images/og-preview.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}
