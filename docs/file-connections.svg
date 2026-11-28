@@ -3,10 +3,10 @@
   <desc id="description">The HTML pages load the shared CSS and page scripts. The page scripts use app.js and, in the roster and arena, comparison.js and the Canvas battle engine. App.js routes requests to the local API, which reads the catalog, saves session data, and generates a QR code.</desc>
   <defs>
     <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 9 4.5 0 9Z" fill="#53627b"/>
+      <path d="M0 0 9 4.5 0 9Z" fill="#a0a0b8"/>
     </marker>
     <style>
-      .link { fill: none; stroke: #53627b; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .link { fill: none; stroke: #a0a0b8; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
       .node { stroke-width: 1.5; }
       .entry { fill: #e8e4ff; stroke: #8072ce; }
       .script { fill: #e6f1ff; stroke: #7a9fce; }
@@ -17,7 +17,7 @@
     </style>
   </defs>
 
-  <rect x="1" y="1" width="838" height="482" rx="18" fill="#f8faff" stroke="#c9d2e4" stroke-width="2"/>
+  <rect x="1" y="1" width="838" height="482" rx="18" fill="#0f0f1a" stroke="#383852" stroke-width="2"/>
 
   <path class="link" d="M420 80V115"/>
   <path class="link" d="M420 96H149V115"/>
