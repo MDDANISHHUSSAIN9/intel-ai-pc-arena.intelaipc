@@ -40,10 +40,58 @@ Serve `dist/` over HTTP because the pages use root-relative links. An internet c
 
 ## Code structure
 
-- `dist/index.html` is the landing page. The `profile/`, `laptops/`, `compare/`, `ai-education/`, `battery/`, `recommendations/`, and `results/` folders each contain one public page.
-- `dist/static/css/main.css` contains shared styling and responsive layouts.
-- `dist/static/js/` contains the page interactions, Canvas battle engine, laptop catalog, local session and scoring logic, and QR generation.
-- `dist/static/images/` and `dist/manifest.webmanifest` contain site artwork and browser metadata.
+### Folder tree
+
+```text
+intel-ai-pc-arena.intelaipc/
+├── README.md
+└── dist/
+    ├── index.html                    # Landing page
+    ├── profile/index.html            # Persona, budget, and priorities
+    ├── laptops/index.html            # Laptop filters and contender selection
+    ├── compare/index.html            # Battle arena and spec comparison
+    ├── ai-education/index.html       # CPU, GPU, and NPU guide with inline controls
+    ├── battery/index.html            # Battery comparison
+    ├── recommendations/index.html    # Ranked matches and radar chart
+    ├── results/index.html            # Final summary and product QR code
+    ├── manifest.webmanifest         # Browser and app metadata
+    └── static/
+        ├── css/
+        │   └── main.css              # Shared theme and layouts
+        ├── images/
+        │   ├── favicon.svg           # Browser tab icon
+        │   └── og-preview.png        # Social link preview
+        └── js/
+            ├── app.js                # Shared request, session, and navigation helpers
+            ├── local-api.js          # Browser-side request handlers and scoring
+            ├── catalog.js            # Laptop specs, benchmarks, and battery data
+            ├── qr-local.js           # Product QR code generator
+            ├── landing.js            # Start the player session
+            ├── profile.js            # Save player preferences
+            ├── comparison.js         # Filter laptops and control the battle
+            ├── arena_battle.js        # Draw and animate the fight on Canvas
+            ├── battery.js            # Show battery data for the selected workload
+            ├── recommendations.js    # Render ranked matches and the chart
+            └── results.js            # Render the final score and QR code
+```
+
+### How the files connect
+
+```mermaid
+flowchart TD
+    Browser["Browser"] --> Pages["Page HTML in dist/"]
+    Pages --> Styles["main.css"]
+    Pages --> Controls["Page scripts in static/js/"]
+    Controls -->|Use shared helpers| App["app.js"]
+    Controls -->|Roster and arena| Compare["comparison.js"]
+    Compare -->|Animates the fight| Engine["arena_battle.js"]
+    App -->|Routes data requests| Local["local-api.js"]
+    Local -->|Reads specs and benchmarks| Catalog["catalog.js"]
+    Local -->|Saves player choices| Session["Browser sessionStorage"]
+    Local -->|Generates product QR code| QR["qr-local.js"]
+```
+
+The landing page loads `landing.js`, and the profile page loads `profile.js`. The roster and arena share `comparison.js` and `arena_battle.js`. The battery, recommendations, and results pages each load their matching script. The CPU, GPU, and NPU guide keeps its tab controls in `ai-education/index.html`.
 
 ## How it works
 
