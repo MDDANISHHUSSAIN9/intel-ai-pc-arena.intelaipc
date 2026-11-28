@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 484" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="484" viewBox="0 0 840 484" role="img" aria-labelledby="title description">
   <title id="title">Intel AI PC Arena file connections</title>
   <desc id="description">The HTML pages load the shared CSS and page scripts. The page scripts use app.js and, in the roster and arena, comparison.js and the Canvas battle engine. App.js routes requests to the local API, which reads the catalog, saves session data, and generates a QR code.</desc>
   <defs>
