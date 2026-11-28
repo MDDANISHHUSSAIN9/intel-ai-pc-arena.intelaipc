@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 484" role="img" aria-labelledby="title description">
+  <title id="title">Intel AI PC Arena file connections</title>
+  <desc id="description">The HTML pages load the shared CSS and page scripts. The page scripts use app.js and, in the roster and arena, comparison.js and the Canvas battle engine. App.js routes requests to the local API, which reads the catalog, saves session data, and generates a QR code.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 4.5 0 9Z" fill="#53627b"/>
+    </marker>
+    <style>
+      .link { fill: none; stroke: #53627b; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow); }
+      .node { stroke-width: 1.5; }
+      .entry { fill: #e8e4ff; stroke: #8072ce; }
+      .script { fill: #e6f1ff; stroke: #7a9fce; }
+      .data { fill: #e0f3eb; stroke: #629887; }
+      text { text-anchor: middle; font-family: system-ui, sans-serif; }
+      .name { fill: #17233d; font-size: 16px; font-weight: 700; }
+      .detail { fill: #43526e; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="482" rx="18" fill="#f8faff" stroke="#c9d2e4" stroke-width="2"/>
+
+  <path class="link" d="M420 80V115"/>
+  <path class="link" d="M420 96H149V115"/>
+  <path class="link" d="M420 171V206"/>
+  <path class="link" d="M420 187H691V206"/>
+  <path class="link" d="M420 262V297"/>
+  <path class="link" d="M691 262V297"/>
+  <path class="link" d="M420 353V404"/>
+  <path class="link" d="M420 377H149V404"/>
+  <path class="link" d="M420 377H691V404"/>
+
+  <rect class="node entry" x="300" y="24" width="240" height="56" rx="10"/>
+  <text class="name" x="420" y="47">HTML pages</text>
+  <text class="detail" x="420" y="66">Browser opens a page under dist/</text>
+
+  <rect class="node entry" x="42" y="115" width="214" height="56" rx="10"/>
+  <text class="name" x="149" y="138">main.css</text>
+  <text class="detail" x="149" y="157">Shared styling and layout</text>
+
+  <rect class="node script" x="300" y="115" width="240" height="56" rx="10"/>
+  <text class="name" x="420" y="138">Page scripts</text>
+  <text class="detail" x="420" y="157">Controls in static/js/</text>
+
+  <rect class="node script" x="300" y="206" width="240" height="56" rx="10"/>
+  <text class="name" x="420" y="229">app.js</text>
+  <text class="detail" x="420" y="248">Shared navigation and requests</text>
+
+  <rect class="node script" x="584" y="206" width="214" height="56" rx="10"/>
+  <text class="name" x="691" y="229">comparison.js</text>
+  <text class="detail" x="691" y="248">Roster and arena controls</text>
+
+  <rect class="node script" x="300" y="297" width="240" height="56" rx="10"/>
+  <text class="name" x="420" y="320">local-api.js</text>
+  <text class="detail" x="420" y="339">Browser-side data and scoring</text>
+
+  <rect class="node script" x="584" y="297" width="214" height="56" rx="10"/>
+  <text class="name" x="691" y="320">arena_battle.js</text>
+  <text class="detail" x="691" y="339">Canvas fight animation</text>
+
+  <rect class="node data" x="42" y="404" width="214" height="56" rx="10"/>
+  <text class="name" x="149" y="427">catalog.js</text>
+  <text class="detail" x="149" y="446">Laptop specs and benchmarks</text>
+
+  <rect class="node data" x="300" y="404" width="240" height="56" rx="10"/>
+  <text class="name" x="420" y="427">Browser sessionStorage</text>
+  <text class="detail" x="420" y="446">Profile and contender choices</text>
+
+  <rect class="node data" x="584" y="404" width="214" height="56" rx="10"/>
+  <text class="name" x="691" y="427">qr-local.js</text>
+  <text class="detail" x="691" y="446">Product QR code</text>
+</svg>

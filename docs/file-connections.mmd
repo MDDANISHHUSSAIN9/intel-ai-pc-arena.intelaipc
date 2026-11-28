@@ -1,0 +1,11 @@
+flowchart TD
+    Browser["Browser"] --> Pages["Page HTML in dist/"]
+    Pages --> Styles["main.css"]
+    Pages --> Controls["Page scripts in static/js/"]
+    Controls -->|Use shared helpers| App["app.js"]
+    Controls -->|Roster and arena| Compare["comparison.js"]
+    Compare -->|Animates the fight| Engine["arena_battle.js"]
+    App -->|Routes data requests| Local["local-api.js"]
+    Local -->|Reads specs and benchmarks| Catalog["catalog.js"]
+    Local -->|Saves player choices| Session["Browser sessionStorage"]
+    Local -->|Generates product QR code| QR["qr-local.js"]

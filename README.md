@@ -17,81 +17,14 @@ The project is presented in the context of Intel 1 Million Minds, a campus outre
 
 ## Installation and local setup
 
-You need Git, Python 3, and a modern browser. The repository contains the ready-to-serve site, so there is no package installation or build command.
+You need Git, Python 3, and a modern browser. Clone the repository, serve the site from its dist folder, and open the local URL in your browser. Follow the [setup guide](docs/setup.md) for the exact commands.
 
-1. Clone the repository and open its directory.
+## Project structure
 
-   ```sh
-   git clone https://github.com/MDDANISHHUSSAIN9/intel-ai-pc-arena.intelaipc.git
-   cd intel-ai-pc-arena.intelaipc
-   ```
+![How the site pages, shared scripts, laptop data, and QR generator connect](docs/file-connections.svg)
 
-2. Start a local web server from the repository root.
-
-   ```sh
-   python -m http.server 8000 --bind 127.0.0.1 --directory dist
-   ```
-
-   Use `python3` on systems that use that command for Python 3, or `py -3` with the Windows Python launcher.
-
-3. Open [the local arena](http://127.0.0.1:8000/) and select **Start Your Journey**. Keep the terminal open while using the site. Press **Ctrl+C** in the terminal to stop the server.
-
-Serve `dist/` over HTTP because the pages use root-relative links. An internet connection is needed to load the third-party styles, fonts, icons, and charts from their CDNs.
-
-## Code structure
-
-### Folder tree
-
-```text
-intel-ai-pc-arena.intelaipc/
-├── README.md
-└── dist/
-    ├── index.html                    # Landing page
-    ├── profile/index.html            # Persona, budget, and priorities
-    ├── laptops/index.html            # Laptop filters and contender selection
-    ├── compare/index.html            # Battle arena and spec comparison
-    ├── ai-education/index.html       # CPU, GPU, and NPU guide with inline controls
-    ├── battery/index.html            # Battery comparison
-    ├── recommendations/index.html    # Ranked matches and radar chart
-    ├── results/index.html            # Final summary and product QR code
-    ├── manifest.webmanifest         # Browser and app metadata
-    └── static/
-        ├── css/
-        │   └── main.css              # Shared theme and layouts
-        ├── images/
-        │   ├── favicon.svg           # Browser tab icon
-        │   └── og-preview.png        # Social link preview
-        └── js/
-            ├── app.js                # Shared request, session, and navigation helpers
-            ├── local-api.js          # Browser-side request handlers and scoring
-            ├── catalog.js            # Laptop specs, benchmarks, and battery data
-            ├── qr-local.js           # Product QR code generator
-            ├── landing.js            # Start the player session
-            ├── profile.js            # Save player preferences
-            ├── comparison.js         # Filter laptops and control the battle
-            ├── arena_battle.js        # Draw and animate the fight on Canvas
-            ├── battery.js            # Show battery data for the selected workload
-            ├── recommendations.js    # Render ranked matches and the chart
-            └── results.js            # Render the final score and QR code
-```
-
-### How the files connect
-
-```mermaid
-flowchart TD
-    Browser["Browser"] --> Pages["Page HTML in dist/"]
-    Pages --> Styles["main.css"]
-    Pages --> Controls["Page scripts in static/js/"]
-    Controls -->|Use shared helpers| App["app.js"]
-    Controls -->|Roster and arena| Compare["comparison.js"]
-    Compare -->|Animates the fight| Engine["arena_battle.js"]
-    App -->|Routes data requests| Local["local-api.js"]
-    Local -->|Reads specs and benchmarks| Catalog["catalog.js"]
-    Local -->|Saves player choices| Session["Browser sessionStorage"]
-    Local -->|Generates product QR code| QR["qr-local.js"]
-```
-
-The landing page loads `landing.js`, and the profile page loads `profile.js`. The roster and arena share `comparison.js` and `arena_battle.js`. The battery, recommendations, and results pages each load their matching script. The CPU, GPU, and NPU guide keeps its tab controls in `ai-education/index.html`.
+- [Folder tree and file roles](docs/project-structure.md)
+- [Editable diagram source](docs/file-connections.mmd)
 
 ## How it works
 
